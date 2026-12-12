@@ -1,0 +1,62 @@
+[
+  {
+    "title": "Start here",
+    "file": "start.md",
+    "part": "Orientation"
+  },
+  {
+    "title": "1. A storage system whose contents can be searched",
+    "file": "chapters/01.md",
+    "part": "Compression and retrieval"
+  },
+  {
+    "title": "2. Model text first, then encode it",
+    "file": "chapters/02.md",
+    "part": "Compression and retrieval"
+  },
+  {
+    "title": "3. Index terms without storing a dense document-by-term table",
+    "file": "chapters/03.md",
+    "part": "Compression and retrieval"
+  },
+  {
+    "title": "4. Turning a query into useful results",
+    "file": "chapters/04.md",
+    "part": "Compression and retrieval"
+  },
+  {
+    "title": "5. Building an index without assuming all data fits in RAM",
+    "file": "chapters/05.md",
+    "part": "Compression and retrieval"
+  },
+  {
+    "title": "6. Compressing images by preserving the right information",
+    "file": "chapters/06.md",
+    "part": "Documents and images"
+  },
+  {
+    "title": "7. Reuse shapes in scanned text",
+    "file": "chapters/07.md",
+    "part": "Documents and images"
+  },
+  {
+    "title": "8. Choose a representation for each page region",
+    "file": "chapters/08.md",
+    "part": "Documents and images"
+  },
+  {
+    "title": "9. Put storage, indexing and access on one budget",
+    "file": "chapters/09.md",
+    "part": "Systems and scale"
+  },
+  {
+    "title": "10. Design for more information without assuming more attention",
+    "file": "chapters/10.md",
+    "part": "Systems and scale"
+  },
+  {
+    "title": "Appendix A. Reproduce the storage-to-query workflow",
+    "file": "chapters/appendix-a.md",
+    "part": "Practice"
+  }
+]
